@@ -52,6 +52,10 @@
     {
       "canonical": "agents/subagents/giga-migrator.md",
       "local": ".claude/agents/giga-migrator.md"
+    },
+    {
+      "canonical": "github/dependabot-actions.yml",
+      "local": ".github/dependabot.yml"
     }
   ],
   "unmanaged": [
