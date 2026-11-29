@@ -124,6 +124,14 @@
     {
       "canonical": "skills/note-article",
       "local": ".agents/skills/note-article"
+    },
+    {
+      "canonical": "skills/giga-measure",
+      "local": ".claude/skills/giga-measure"
+    },
+    {
+      "canonical": "skills/giga-measure",
+      "local": ".agents/skills/giga-measure"
     }
   ],
   "//dirs": "スキルは .claude/skills と .agents/skills の 両方に 配る（Claude Code と Antigravity で 読む 場所が ちがう）。片方だけ 登録すると、もう片方は 書き替えても 緑の まま 通る。"
